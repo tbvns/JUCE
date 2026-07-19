@@ -40,7 +40,7 @@ public class Java
 {
     static
     {
-        System.loadLibrary ("juce_jni");
+        System.loadLibrary ("todio_juce");
     }
 
     public native static void initialiseJUCE (Context appContext);
